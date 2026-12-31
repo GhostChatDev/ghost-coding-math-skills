@@ -1,7 +1,7 @@
-# ghost-coding-math-skills (work in progress)
+# ghost-coding-math-skills
 
-Skills for making sounds, music, pictures, worlds, movement and videos from code and numbers alone. No recordings, no stock files, no
-paid service: what you make is yours. The only thing that costs is the AI you talk to.
+Skills for making sound from code and numbers alone: game effects, voices, places and loudness, 42 sounds in all. Music, pictures,
+worlds, movement and videos are planned. No recordings, no stock files, no paid service: what you make is yours. The only thing that costs is the AI you talk to.
 
 - **Agents:** read `AGENTS.md` first. It says which skills to read for what.
 - **People:** attach this repository to your chat as a reference repository, and write what you want to make.
